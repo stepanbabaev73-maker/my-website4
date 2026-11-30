@@ -1,0 +1,9 @@
+name = "elbrus-telegram"
+main = "worker/index.js"
+compatibility_date = "2024-11-01"
+
+[vars]
+# Адрес сайта на GitHub Pages (только домен, без /my-website/). ЗАМЕНИТЕ USERNAME.
+ALLOWED_ORIGIN = "https://USERNAME.github.io"
+TZ_NAME = "Europe/Moscow"
+SHOW_ERRORS = "false"

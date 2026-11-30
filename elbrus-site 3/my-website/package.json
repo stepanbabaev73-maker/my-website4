@@ -1,0 +1,11 @@
+{
+  "name": "elbrus-site",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js",
+    "check": "node server/check.js",
+    "worker:deploy": "npx wrangler deploy"
+  },
+  "engines": { "node": ">=18" }
+}
